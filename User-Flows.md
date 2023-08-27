@@ -9,4 +9,5 @@ For the future: Users which are not logged in should initialized with a guest en
 
 ![next_challenge](https://github.com/CloseChoice/dataframetrainer/assets/31857876/986b2f27-a02c-4138-8ad8-5e231f59781f)
 
-
+# Create User Flow
+![Create User Flow Diagram](https://github.com/CloseChoice/dataframetrainer/assets/31857876/7506254f-109c-45d8-9bd6-c82f4255e230)
